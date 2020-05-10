@@ -1,0 +1,1 @@
+This is a log of bugs currently in the build of the game
